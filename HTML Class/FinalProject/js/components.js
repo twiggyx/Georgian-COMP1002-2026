@@ -20,17 +20,11 @@ const navBarLinks = [
   <ul>${links}</ul>
   </nav>`;
 }
-//check to see if were on current oage being hovered
-const current = link.page === currentPage
-? 'aria-current="page"'
-: "";
 
 //create footer function for global footers
 function createFooter() {
     return `
-    <footer>
         <p>&copy; 2026 ${siteName}.</p>
         <p>All rights reserved.</p>
-    </footer>
     `;
 }
