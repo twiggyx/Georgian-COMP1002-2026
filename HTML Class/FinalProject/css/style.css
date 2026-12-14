@@ -1,0 +1,6 @@
+/* CSS for highlighted nav bar colour */
+a[aria-current="page"] {
+  color: #fff;
+  background-color: #000;
+  font-weight: bold;
+}

@@ -1,0 +1,36 @@
+// create a variable to hold the site name
+const siteName = "The Next Big Thing: Nokia 1011";
+
+// create nav bar links
+const navBarLinks = [
+  { name: "Home", href: "HomePage.html" },
+  { name: "About", href: "AboutUs.html" },
+  { name: "Contact", href: "ContactUs.html" },
+  { name: "Shop", href: "shopPage.html" },];
+// create header function to create the header and nav bar
+  function createHeader(currentPage){
+    const links = navBarLinks.map((link) => {
+        return `<li><a href="${link.href}">${link.name}</a></li>`;
+    })
+  .join("");
+//pushing this specific code to actual html showup
+  return `
+  <h1>${siteName}</h1>
+  <nav>
+  <ul>${links}</ul>
+  </nav>`;
+}
+//check to see if were on current oage being hovered
+const current = link.page === currentPage
+? 'aria-current="page"'
+: "";
+
+//create footer function for global footers
+function createFooter() {
+    return `
+    <footer>
+        <p>&copy; 2026 ${siteName}.</p>
+        <p>All rights reserved.</p>
+    </footer>
+    `;
+}
