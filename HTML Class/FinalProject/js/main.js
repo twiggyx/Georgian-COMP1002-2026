@@ -6,7 +6,7 @@ const footer = document.querySelector("#site-footer");
 const cta = document.querySelector("#cta");
 const cards = document.querySelector("#cards")
 
-
+//making array for product cards to include key details
 const products = [
     {
         title: "Nokia 1011",
