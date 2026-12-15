@@ -6,7 +6,7 @@ body {
     margin: 0;
     background-color: #f4f6f8;
     color: #222222;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Arial, sans-serif;
     line-height: 1.2;
 }
 
@@ -28,7 +28,7 @@ header {
 header h1 {
     margin: 5px 0 15px;
     font-size: 26px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "IBM Plex Serif", serif;
     color: white;
 }
 
@@ -51,7 +51,7 @@ header a {
 }
 
 header a:hover {
-    background-color: #1b5488;
+    background-color: #184b7b;
 }
 
 /* Highlight for the current page if one is set */
@@ -201,6 +201,7 @@ a {
 /* About page testimonials */
 .AboutUsTitle {
     margin-bottom: 30px;
+    font-family: "IBM Plex Serif", serif;
 }
 
 .TestimonialOne, .TestimonialTwo {
@@ -221,7 +222,8 @@ a {
 }
 
 .TestimonialOne p, .TestimonialTwo p {
-    font-size: 17px;
+    font-family: "Michroma", sans-serif;
+    font-size: 15px;
     color: #444;
 }
 
@@ -287,6 +289,10 @@ main > a {
     margin: 10px 0 25px;
 }
 
+main > h1 {
+    font-family: "IBM Plex Serif", serif;
+}
+
 /* Website footer */
 footer {
     background-color: #00264d;
@@ -322,7 +328,6 @@ footer p {
 
     .card {
         width: 100%;
-        box-sizing: border-box;
     }
 
     header ul {
