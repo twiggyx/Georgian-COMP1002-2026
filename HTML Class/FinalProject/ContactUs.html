@@ -14,10 +14,41 @@
 <!--Loading premade js header-->
 <header id="site-header"></header>
 <main>
-<h1 class ="AboutUsTitle">About Us - Nokia</h1>
-<section class ="Testimonials">
-
-</section>
+    <h1>Get in Contact!</h1>
+    <section>
+        <!--Creating contact form for page-->
+        <form class = "FormPage" method = "post" action = "somefile.php">
+            <label for = "flName">Your First and Last Name:</label>
+            <br>
+            <input type = "text" id = "flName" name = "flName" required>
+            <br>
+            <label for = "phoneNumber">Your Phone Number:</label>
+            <br>
+            <input type = "text" id = "phoneNumber" name = "phoneNumber">
+            <br>
+            <label for = "emailLog">Your E-mail:</label>
+            <br>
+            <input type ="email" id = "emailLog" name = "emailLog">
+            <br>
+            <!--List for options to choose on contact form-->
+            <label for = "OptionList">Reason for Contacting:</label>
+            <br>
+            <select id = "OptionList" name = "OptionList">
+                <!--Adding 4 different options to choose from-->
+                <option value = "Charger">Nokia Charger</option>
+                <option value = "Nokia">Nokia 1011</option>
+                <option value = "Case">Nokia Phone Case</option>
+                <option value = "Other">Other Reason</option>
+            </select>
+            <br>
+            <!--Setting text box for message content-->
+            <label for = "Message">Write to Us</label>
+            <br>
+            <textarea name = "Message" rows ="10" cols = "20"></textarea>
+            <br>
+            <input type = "submit" value = "Submit">
+        </form>
+    </section>
 </main>
 <!--Loading premade js footer-->
 <footer id="site-footer"></footer>

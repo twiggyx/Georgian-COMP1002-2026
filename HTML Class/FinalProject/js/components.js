@@ -6,7 +6,7 @@ const navBarLinks = [
   { name: "Home", href: "HomePage.html" },
   { name: "About", href: "AboutUs.html" },
   { name: "Contact", href: "ContactUs.html" },
-  { name: "Shop", href: "shopPage.html" },];
+  { name: "Shop", href: "ShopPage.html" },];
 // create header function to create the header and nav bar
   function createHeader(currentPage){
     const links = navBarLinks.map((link) => {
