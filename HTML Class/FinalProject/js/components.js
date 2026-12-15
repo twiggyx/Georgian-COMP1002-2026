@@ -40,12 +40,20 @@ function createCalltoAction(content){
 //creating my card function for product gallery
 function createCard(item){
   return `
+  <article class="card">
   <img src ="${item.image}" alt="${item.title}">
   <h3>${item.title}</h3>
   <p>${item.description}</p>
-  <p>${item.price}</p>`;
+  <p>${item.price}</p>
+  <a class = "buyButtons" href=${item.link}>Buy Now</a>
+  </article>
+  `;
 }
 
-const cardsThree = products
-.map(product => createCard(product))
-.join("");
+function createProductGallery(products){
+  const cards = products
+  .map(product => createCard(product))
+  .join("");
+  return cards;
+}
+
