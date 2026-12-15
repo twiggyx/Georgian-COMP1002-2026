@@ -36,3 +36,16 @@ function createCalltoAction(content){
   <p>${content.text}</p>
   <a class = "cta-button" href = "${content.link}"> ${content.buttonText}</a>`;
 }
+
+//creating my card function for product gallery
+function createCard(item){
+  return `
+  <img src ="${item.image}" alt="${item.title}">
+  <h3>${item.title}</h3>
+  <p>${item.description}</p>
+  <p>${item.price}</p>`;
+}
+
+const cardsThree = products
+.map(product => createCard(product))
+.join("");

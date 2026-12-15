@@ -6,8 +6,29 @@ const footer = document.querySelector("#site-footer");
 const cta = document.querySelector("#cta");
 
 
+const products = [
+    {
+        title: "Nokia 1011",
+        description: "The Iconic Nokia Returns",
+        price: 259.99,
+        image: "img/NokiaCard.jpg"
+    },
+    {
+        title: "Nokia Charger",
+        description: "Don't Let it Die!",
+        price: 39.99,
+        image: "img/NokiaCharger.jpg"
+    },
+    {
+        title: "Nokia Phone Case",
+        description: "Making the Brick an even Brickier Brick",
+        price: 19.99,
+        image: "img/NokiaCase.jpg"
+    }
+]
 
 
+//making cta array for preset card
 const ctaContent = {
     home: {
         heading: "Check Out our New Release!",
