@@ -1,3 +1,17 @@
+body{
+    /*Setting height and colum flex so i can push footer to bottom */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+
+main{
+    /* content takes up most of page */
+    flex: 1;
+}
+
 /* CSS for highlighted nav bar colour */
 a[aria-current="page"] {
   color: #fff;
@@ -6,16 +20,17 @@ a[aria-current="page"] {
 }
 
 footer{
+    /*Text and colouring */
 background-color: #000;
 color: white;
 text-align: center;
-padding: 20px;
 }
 
 header{
+    /*Colouring */
     background-color: #003366;
     color: white;
-    padding: 20px;
+    padding: 10px;
 }
 
 header ul{
@@ -28,4 +43,12 @@ header ul{
 header a{
     color: white;
     text-decoration: none;
+}
+
+.cta{
+    text-align: center;
+}
+
+.cta-button{
+    display: inline-block;
 }

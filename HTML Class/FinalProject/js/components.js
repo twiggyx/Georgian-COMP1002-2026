@@ -28,3 +28,11 @@ function createFooter() {
         <p>All rights reserved.</p>
     `;
 }
+
+//creating a cta function for main page button
+function createCalltoAction(content){
+  return`
+  <h2>${content.heading}</h2>
+  <p>${content.text}</p>
+  <a class = "cta-button" href = "${content.link}"> ${content.buttonText}</a>`;
+}
